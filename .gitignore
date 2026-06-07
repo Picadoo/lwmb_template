@@ -1,0 +1,18 @@
+# Node（build.js 若用 npm 时）
+node_modules/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# Word 临时锁文件
+~$*.docx
+~$*.doc
+
+# 操作系统垃圾文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 禁止上传：未公开论文 / 敏感文档
+基于监督学习算法的卫星遥感影像分块分类水体识别方法20240626.docx
